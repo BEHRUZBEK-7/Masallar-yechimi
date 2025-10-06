@@ -1,0 +1,2 @@
+# Masallar-yechimi
+Maslalar yechimi
